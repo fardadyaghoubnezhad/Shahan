@@ -1,2 +1,2 @@
-## Baby Activity Monitor
-
+# Baby Activity Monitor
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
